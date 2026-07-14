@@ -1,0 +1,19 @@
+                                       OpenRadioss Simulation Statistical Summary
+
+                                                  The MEANS Procedure
+
+ Variable          Label                         N           Mean        Std Dev        Minimum        Maximum
+ -------------------------------------------------------------------------------------------------------------
+ INTERNAL_ENERGY                               100      4.3917908      3.3807952      0.0000000     10.7000000
+ KINETIC_ENERGY                                100      0.0156987      0.0034685      0.0000000      0.0265000
+ X_MOMENTUM                                    100      0.0352920      0.0067008      0.0000000      0.0529000
+ TIME_STEP                                     100      0.0002836      0.0000005      0.0002830      0.0002840
+ ENERGY_BALANCE    Energy Balance Ratio         99      0.9998256      0.0016690      0.9920463      1.0059211
+ PLASTIC_FRACTION  Plastic Work Fraction        99      0.4229482      0.2802398      0.0000000      0.7598131
+ -------------------------------------------------------------------------------------------------------------
+
+                                                 Final Simulation State
+
+  Obs  time  INTERNAL_ENERGY  KINETIC_ENERGY  X_MOMENTUM  TIME_STEP  EXTERNAL_WORK  PLASTIC_WORK  ENERGY_BALANCE  PLASTIC_FRACTION
+    1  0.99            10.70            0.01      0.0329   0.000284          10.80          8.13          99.20%            75.98%
+

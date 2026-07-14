@@ -1,0 +1,35 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260714T061458Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA simout
+
+NOTE: Processing inline DATALINES (120 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote simout (100 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA RADIOSS_DATA
+
+NOTE: Division by zero detected.
+NOTE: Division by zero detected.
+
+NOTE: Read 100 rows from simout.
+NOTE: Wrote RADIOSS_DATA (100 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA FINAL_STATE
+
+
+NOTE: Read 100 rows from RADIOSS_DATA.
+NOTE: Wrote FINAL_STATE (1 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=FINAL_STATE
+
+NOTE: PROC PRINT completed: 1 observations printed, 9 variables
