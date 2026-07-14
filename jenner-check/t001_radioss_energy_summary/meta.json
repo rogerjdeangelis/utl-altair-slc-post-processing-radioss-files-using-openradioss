@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_radioss_energy_summary",
+  "source_file": "utl-altair-slc-post-processing-radioss-files-using-openradioss.sas",
+  "source_blob_sha": "e5df2f9b58fe21db51aabaf5d625192da263821b",
+  "source_commit": "80ead5aa90c8de57076f262a7927b1f9e10bcfec",
+  "notes": "OpenRadioss tensile-test post-processing: reads the RADIOSS time-history export (INFORMAT/INPUT/DROP lists verbatim from author, D:\\ INFILE swapped to inlined DATALINES sampled from the repo zug_test3_RST01.csv, first 120 data rows), computes ENERGY_BALANCE / PLASTIC_FRACTION / dif(TIME_STEP), then PROC MEANS summary + FINAL_STATE PROC PRINT. workx libname rewritten to WORK; %utlfkil/ODS/SGPLOT/PROC PYTHON steps (personal util macro, PNG graphics, SLC-only) omitted. Division-by-zero NOTE at t=0 row matches author documented output (N=99 not 100 for ratio vars)."
+}
